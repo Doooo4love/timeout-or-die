@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "timeout-or-die"
+version = "0.1.0"
+description = "Flag network and subprocess calls that can hang forever for lack of a timeout"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+
+[project.scripts]
+timeout-or-die = "timeout_or_die.cli:main"
+
+[tool.setuptools]
+packages = ["timeout_or_die"]
